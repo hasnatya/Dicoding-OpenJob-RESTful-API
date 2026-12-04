@@ -1,0 +1,21 @@
+{
+  "name": "openjob-consumer",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Consumer RabbitMQ independen untuk notifikasi email lamaran OpenJob",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "start:dev": "node --watch src/index.js",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "amqplib": "2.2.0",
+    "dotenv": "18.0.7",
+    "nodemailer": "10.1.0",
+    "pg": "8.23.1"
+  }
+}

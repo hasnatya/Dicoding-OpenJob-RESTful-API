@@ -1,0 +1,1 @@
+This text file is intentionally not a PDF. Upload must return HTTP 400.

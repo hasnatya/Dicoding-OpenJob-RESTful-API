@@ -1,0 +1,38 @@
+{
+  "name": "openjob-fbe2-advanced",
+  "version": "2.0.0",
+  "private": true,
+  "description": "OpenJob RESTful API V2 \u2014 Express, PostgreSQL, Redis, RabbitMQ, Multer",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "start:dev": "node --watch src/server.js",
+    "migrate": "node scripts/migrate.js",
+    "migrate:up": "node scripts/migrate.js up",
+    "migrate:down": "node scripts/migrate.js down",
+    "migrate:create": "node-pg-migrate create",
+    "generate:secrets": "node scripts/generate-secrets.js",
+    "check": "node scripts/check.js",
+    "test:advanced": "node --test --test-concurrency=1 tests/advanced.test.js"
+  },
+  "dependencies": {
+    "amqplib": "2.2.0",
+    "bcryptjs": "3.0.3",
+    "dotenv": "18.0.7",
+    "express": "5.3.0",
+    "joi": "18.2.9",
+    "jsonwebtoken": "9.0.3",
+    "multer": "2.4.0",
+    "node-pg-migrate": "9.0.0",
+    "pg": "8.23.1",
+    "redis": "6.3.0"
+  },
+  "devDependencies": {
+    "mailparser": "3.9.38",
+    "newman": "6.2.3",
+    "smtp-server": "3.19.21"
+  }
+}
